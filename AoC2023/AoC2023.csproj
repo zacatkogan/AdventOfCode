@@ -9,7 +9,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="AoCHelper" Version="3.0.0" />
+    <PackageReference Include="AoCHelper" Version="5.0.0" />
     <PackageReference Include="MathNet.Spatial" Version="0.6.0" />
   </ItemGroup>
 

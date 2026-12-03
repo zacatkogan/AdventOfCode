@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.0.31912.275
+# Visual Studio Version 18
+VisualStudioVersion = 18.12.12412.261 stable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AdventOfCode", "AdventOfCode\AdventOfCode.csproj", "{C2DF6BA6-A7FC-41FD-B2B9-135A3985F625}"
 EndProject
@@ -22,6 +22,8 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SourceGenerators", "SourceGenerators\SourceGenerators.csproj", "{B48D3F9A-1DD2-4776-9D02-B5A85D5820FF}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AoC2025", "AoC2025\AoC2025.csproj", "{8C562E4D-B89C-4F8A-A4BA-7AD0706679A8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AoC2026", "AoC2026\AoC2026.csproj", "{39498205-C519-4839-8CEF-8F3B58D07000}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -69,6 +71,10 @@ Global
 		{8C562E4D-B89C-4F8A-A4BA-7AD0706679A8}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{8C562E4D-B89C-4F8A-A4BA-7AD0706679A8}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{8C562E4D-B89C-4F8A-A4BA-7AD0706679A8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{39498205-C519-4839-8CEF-8F3B58D07000}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{39498205-C519-4839-8CEF-8F3B58D07000}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{39498205-C519-4839-8CEF-8F3B58D07000}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{39498205-C519-4839-8CEF-8F3B58D07000}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

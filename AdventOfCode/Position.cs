@@ -173,7 +173,7 @@ namespace AdventOfCode
         }
     }
 
-    public record struct Position3d : IEnumerable<int>
+    public record class Position3d : IEnumerable<int>
     {
         public Position3d(int x, int y, int z)
         {

@@ -7,7 +7,7 @@ using System.IO;
 
 public class Downloader
 {
-    private const string SESSION_COOKIE = "53616c7465645f5f88f10881ad7bb00bd5de3ae597b0593046f6ca57a73adcd1de70ea8006a2bc0df7ea5b1820475fce20c13f7a2f87908d53b28ee537d1cfc6";
+    private const string SESSION_COOKIE = "53616c7465645f5fe3f8edbf0c1ac25629cf63f916d3364b3239011d23063a25a08e17d2df4e9fd07f22b96e5b2c9c6b7f88c7c3563a86c45e5cddadfa890ea6";
     private const string URL = "https://adventofcode.com/{0}/day/{1}/input";
 
     public static string DefaultPath = "./data/{0}/{1}.txt"; // 0 - year, 1 - day

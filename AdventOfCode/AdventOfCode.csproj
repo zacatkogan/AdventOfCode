@@ -8,7 +8,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="AoCHelper" Version="3.0.0" />
+    <PackageReference Include="AoCHelper" Version="5.0.0" />
     <PackageReference Include="Magick.net-q8-anycpu" Version="12.2.1" />
     <PackageReference Include="Magick.net.core" Version="12.2.1" />
     <PackageReference Include="MathNet.Numerics" Version="5.0.0" />
@@ -17,7 +17,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\SourceGenerators\SourceGenerators.csproj" ReferenceOutputAssembly="false" OutputItemType="Analyzer"/>
+    <ProjectReference Include="..\SourceGenerators\SourceGenerators.csproj" ReferenceOutputAssembly="false" OutputItemType="Analyzer" />
   </ItemGroup>
 
 </Project>

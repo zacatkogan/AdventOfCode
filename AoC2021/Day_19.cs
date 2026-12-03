@@ -1,5 +1,4 @@
 using AdventOfCode.Utils;
-using MathNet.Numerics.LinearAlgebra;
 using System.Collections.Immutable;
 
 namespace AdventOfCode.AoC2021
